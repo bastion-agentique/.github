@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/EVM-000?style=flat&logo=ethereum" alt="EVM">
   <img src="https://img.shields.io/badge/Rust-000?style=flat&logo=rust" alt="Rust">
   <img src="https://img.shields.io/badge/TypeScript-000?style=flat&logo=typescript" alt="TypeScript">
+  <a href="https://github.com/daemon-blockint-technologies"><img src="https://img.shields.io/badge/built_on-Daemon_Blockint_Tech-000?style=flat" alt="Daemon Blockint Tech"></a>
 </p>
 
 ---
@@ -29,6 +30,17 @@ AI agents control wallets. That is terrifying. Bastion is the deterministic barr
 | Gas budget blows through your SOL | Rate limits and SOL caps enforced per-agent |
 | No idea what your agent did yesterday | On-chain audit record on Solana Explorer |
 | Agent uses malicious API endpoint | Web2 proxy firewall inspects URL and payload |
+
+## Built On Daemon Blockint Technologies
+
+Bastion's **GrondOSINT Oracle** — the risk scoring engine that powers address and API endpoint reputation — is built on **[Daemon Blockint Technologies](https://github.com/daemon-blockint-technologies)**. Daemon Protocol provides the investigation graph, sanctions screening, and case management infrastructure that Bastion uses to score every transaction and API call before it reaches the chain.
+
+| Daemon Component | Bastion Integration |
+|---|---|
+| Investigation Graph (Neo4j) | Correlates wallet addresses with known threat actors |
+| Sanctions Screening Engine | Checks every transaction destination against OFAC/UN/EU lists |
+| Case Management | Every flagged transaction becomes a Daemon case with full audit trail |
+| Ontology Service | Maps agent identities, policies, and delegation hierarchies as graph entities |
 
 ## Repositories
 
@@ -93,5 +105,5 @@ cargo run --bin bastion-sidecar
 ---
 
 <p align="center">
-  <sub>Singapore · <a href="https://bastion-agentique.fly.dev">bastion-agentique.fly.dev</a></sub>
+  <sub>Built on <a href="https://github.com/daemon-blockint-technologies">Daemon Blockint Technologies</a> · Singapore · <a href="https://bastion-agentique.fly.dev">bastion-agentique.fly.dev</a></sub>
 </p>
