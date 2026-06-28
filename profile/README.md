@@ -25,7 +25,7 @@ AI agents control wallets. That is terrifying. Bastion is the deterministic barr
 
 | Threat | Bastion's Response |
 |---|---|
-| Prompt injection tricks agent into draining wallet | Simulation predicts balance change — blocks it |
+| Prompt injection tricks agent into draining wallet | Simulation predicts balance change and blocks it |
 | Agent tries calling an unknown program | Program whitelist rejects it |
 | Gas budget blows through your SOL | Rate limits and SOL caps enforced per-agent |
 | No idea what your agent did yesterday | On-chain audit record on Solana Explorer |
@@ -33,7 +33,7 @@ AI agents control wallets. That is terrifying. Bastion is the deterministic barr
 
 ## Built On Daemon Blockint Technologies
 
-Bastion's **GrondOSINT Oracle** — the risk scoring engine that powers address and API endpoint reputation — is built on **[Daemon Blockint Technologies](https://github.com/daemon-blockint-technologies)**. Daemon Protocol provides the investigation graph, sanctions screening, and case management infrastructure that Bastion uses to score every transaction and API call before it reaches the chain.
+Bastion's **GrondOSINT Oracle** is the risk scoring engine that powers address and API endpoint reputation. It is built on **[Daemon Blockint Technologies](https://github.com/daemon-blockint-technologies)**. Daemon Protocol provides the investigation graph, sanctions screening, and case management infrastructure that Bastion uses to score every transaction and API call before it reaches the chain.
 
 | Daemon Component | Bastion Integration |
 |---|---|
